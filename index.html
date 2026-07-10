@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB Décor — Events &amp; Weddings Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="brand">
+    <span class="brand-name">AB&nbsp;Décor</span>
+    <span class="brand-dot"></span>
+    <span class="brand-tag">Events &amp; Weddings</span>
+  </div>
+  <nav class="nav-links">
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-cta">Inquire</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">
+      <span class="eyebrow-line"></span>
+      <span class="eyebrow-text">Portfolio</span>
+    </div>
+    <h1 class="hero-title">Warmth, gathered<br><em>into a room.</em></h1>
+    <p class="hero-copy">A gallery of ceremonies, receptions and tablescapes we've styled — candlelight, gathered florals, and the small details that make a day feel like home.</p>
+  </div>
+</section>
+
+<div id="gallery" class="filters"></div>
+
+<section class="grid-section">
+  <div class="grid" id="tileGrid"></div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">Let's talk</span>
+      </div>
+      <h2 class="contact-title">Tell us about<br>your day.</h2>
+      <p class="contact-copy">Share a few details and we'll be in touch within two business days to talk styling, dates and where to begin.</p>
+      <div class="contact-details">
+        <div class="detail">
+          <span class="detail-label">Email</span>
+          <a href="mailto:hello@abdecor.co">hello@abdecor.co</a>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Studio</span>
+          <span class="detail-value">By appointment · Portland, OR</span>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Booking</span>
+          <span class="detail-value">Spring &amp; Summer 2026 open</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-card" id="contactCard">
+      <form id="contactForm" class="contact-form">
+        <div class="field">
+          <label>Name</label>
+          <input required type="text" placeholder="Your name" name="name">
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input required type="email" placeholder="you@email.com" name="email">
+        </div>
+        <div class="field">
+          <label>Event date</label>
+          <input type="text" placeholder="Approximate date" name="date">
+        </div>
+        <div class="field">
+          <label>A little about it</label>
+          <textarea rows="4" placeholder="Guest count, venue, the feeling you're after…" name="details"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send inquiry</button>
+      </form>
+      <div id="thankYou" class="thank-you" hidden>
+        <div class="check">✓</div>
+        <h3>Thank you</h3>
+        <p>Your note is on its way. We'll be in touch very soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-brand">AB&nbsp;Décor</span>
+    <span class="footer-copy">© 2026 AB Décor · Event &amp; Wedding Styling</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose">×</button>
+  <button class="lb-prev" id="lbPrev">‹</button>
+  <button class="lb-next" id="lbNext">›</button>
+  <div class="lb-content" id="lbContent">
+    <img id="lbImg" alt="">
+    <div class="lb-meta">
+      <span id="lbTitle"></span>
+      <span id="lbCounter"></span>
+    </div>
+  </div>
+</div>
+
+<input type="file" id="fileInput" accept="image/*" hidden>
+
+<script src="script.js"></script>
+</body>
+</html>
